@@ -1,0 +1,14 @@
+{
+    "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+    "type": "Code",
+    "modid": "manualcartography",
+    "name": "Manual Cartography",
+    "authors": [
+        "KoloMl"
+    ],
+    "description": "Bundle of instruments to create maps of your world. Manually!",
+    "version": "0.0.1",
+    "dependencies": {
+        "game": "1.22.2"
+    }
+}

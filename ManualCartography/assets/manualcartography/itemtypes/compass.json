@@ -1,0 +1,12 @@
+{
+  "code": "compass",
+  "class": "manualcartography.itemcompass",
+  "maxstacksize": 1,
+  "shape": {
+    "base": "game:shapes/item/utility/compass"
+  },
+  "creativeinventory": {
+    "items": [ "*" ],
+    "manualcartography": [ "*" ]
+  }
+}
